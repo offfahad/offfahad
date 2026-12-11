@@ -9,7 +9,7 @@
 </p>
 
 <p align="start">
-  To explore more of my work, architecture breakdowns, and live projects, visit my <a href="https://offfahad.netlify.app/" target="_blank"><u>portfolio</u></a>.
+  To explore more of my work, architecture breakdowns, and live projects, visit my <a href="https://offfahad.vercel.app/" target="_blank"><u>portfolio</u></a>.
 </p>
 
 <p align="start">
